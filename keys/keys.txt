@@ -1,0 +1,5 @@
+Public Key (n, e):
+Kunci Publik : (4189, 3817)
+
+Private Key (n, d):
+Kunci Privat : (4189, 2573)
